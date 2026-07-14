@@ -1,0 +1,4 @@
+[     182ms] [ERROR] Failed to find a valid digest in the 'integrity' attribute for resource 'https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js' with computed SHA-384 integrity '9nhczxUqK87bcKHh20fSQcTGD4qq5GhayNYSYWqwBkINBhOfQLg/P5HG5lF1urn4'. The resource has been blocked. @ http://127.0.0.1:8765/:0
+[     217ms] [ERROR] Failed to load dashboard data: ReferenceError: Chart is not defined
+    at load (http://127.0.0.1:8765/:54:7) @ http://127.0.0.1:8765/:93
+[     232ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:8765/favicon.ico:0
