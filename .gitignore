@@ -14,3 +14,7 @@ __pycache__/
 !env.example
 *.pem
 *.key
+
+# Playwright CLI local artifacts
+.playwright-cli/
+

@@ -1,3 +1,0 @@
-[     395ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:8082/api/auth/me:0
-[     402ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:8082/api/entitlements/me:0
-[     624ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:8082/api/sports-lines?sports=nba%2Cnfl%2Cmlb&date=20260714:0
